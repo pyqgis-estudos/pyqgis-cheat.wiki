@@ -22,4 +22,7 @@ self.dlg._camada.addItems([layer.name() for layer in layers])
 ...
 dlg.show()
 ```
-
+ Para acessar à camada selecionada:
+```python
+selectedLayerIndex = self.dlg.comboBox.currentIndex()
+```
