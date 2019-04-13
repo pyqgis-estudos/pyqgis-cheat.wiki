@@ -18,6 +18,10 @@ self.dlg._camada.clear()
 # Populate the comboBox with names of all the loaded layers
 self.dlg._camada.addItems([layer.name() for layer in layers])
 
+# Choose the active Layer
+layers = [l.layer() for l in layers]
+index = layers.index(iface.activeLayer())
+self.dlg._camada.setCurrentIndex(index)
 
 ...
 dlg.show()
