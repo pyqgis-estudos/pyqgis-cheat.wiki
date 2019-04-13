@@ -1,0 +1,25 @@
+# Entrada de Dados
+## Arquivos
+
+
+## Camadas
+Em um plugin a especificação de uma camada pode ser dada por meio de uma lista das existentes no projeto.
+
+No módulo run(), o qual é executado toda vez que é clicado no ícone do plugin, após a criação do dlg, pode-se colocar a captura dos nomes das camadas e inseri-las no comboBox.
+```python
+def run():
+...
+
+# LAYERS OPTIONS
+# Fetch the currently loaded layers
+layers = QgsProject.instance().layerTreeRoot().children()
+# Clear the contents of the comboBox from previous runs
+self.dlg._camada.clear()
+# Populate the comboBox with names of all the loaded layers
+self.dlg._camada.addItems([layer.name() for layer in layers])
+
+
+...
+dlg.show()
+```
+
