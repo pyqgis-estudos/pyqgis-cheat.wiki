@@ -30,3 +30,9 @@ dlg.show()
 ```python
 selectedLayerIndex = self.dlg.comboBox.currentIndex()
 ```
+
+Carregar camada
+```python
+dir_shape = '...'
+iface.addVectorLayer(dir_shape , "Nome para a camada", "ogr")
+```
