@@ -31,8 +31,14 @@ dlg.show()
 selectedLayerIndex = self.dlg.comboBox.currentIndex()
 ```
 
-Carregar camada
+### Carregar camada shapefile
 ```python
 dir_shape = '...'
 iface.addVectorLayer(dir_shape , "Nome para a camada", "ogr")
+```
+
+### Carregar camada raster
+```python
+dir_shape = '...'
+iface.addRasterLayer(dir_shape , "Nome para a camada", "gdal")
 ```
