@@ -36,9 +36,19 @@ selectedLayerIndex = self.dlg.comboBox.currentIndex()
 dir_shape = '...'
 iface.addVectorLayer(dir_shape , "Nome para a camada", "ogr")
 ```
+Com múltiplas sub-camadas, como para Geopackages e KMZ:
+```python
+from osgeo import ogr
+
+databasepath = r"C:\...\OUTOUT_Earth.kmz"
+conn = ogr.Open(databasepath)
+for i in conn:
+    iface.addVectorLayer(databasepath + ""|layername="" + i.GetName(), i.GetName(), 'ogr')
+```
 
 ### Carregar camada raster
 ```python
 dir_shape = '...'
 iface.addRasterLayer(dir_shape , "Nome para a camada", "gdal")
 ```
+
