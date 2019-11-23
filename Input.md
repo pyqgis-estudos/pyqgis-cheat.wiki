@@ -1,13 +1,13 @@
 # Entrada de Dados
 
 Resumo de Ferramentas:
-* iface.addRasterLayer()
+_* iface.addRasterLayer()_
 
-* iface.addVectorLayer()
+_* iface.addVectorLayer()_
 
-* QgsProject.instance().addMapLayer()
+_* QgsProject.instance().addMapLayer()_
 
-* QgsProject.instance().addMapLayers()
+_* QgsProject.instance().addMapLayers()_
 
 Referência: https://courses.spatialthoughts.com/pyqgis-in-a-day.html#adding-data-sources
 
@@ -15,7 +15,7 @@ Referência: https://courses.spatialthoughts.com/pyqgis-in-a-day.html#adding-dat
 
 URI (Uniform Resource Identifier) - é a identificação única de um dado.
 * Arquivos no computador local: caminho do arquivo
-* Banco de Dados: É construído pela classe QgsDataSou.rceUri() com: encodes, caminho do banco de dados, tabela, usuário, senha.
+* Banco de Dados: É construído pela classe QgsDataSourceUri() com: encodes, caminho do banco de dados, tabela, usuário, senha.
 * WFS, WMS: é o URL web.
 
 ## Provedores
