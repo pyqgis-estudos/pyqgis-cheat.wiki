@@ -22,3 +22,10 @@ df = pd.DataFrame(vdata, columns=names)
 crs = {'init': l.crs().geographicCrsAuthId()} 
 geo_df = gpd.GeoDataFrame(df, crs=crs)
 ```
+
+## Cria um GEoDataFrame a partir de um arquivo
+
+Uma outra opção é abrir diretamente um arquivo vetorial no GeoPandas. Isso evita carregar desnecessariamente no Qgis.
+```py
+gdf = geopandas.read_file("package.gpkg", layer='single-layer')
+```
